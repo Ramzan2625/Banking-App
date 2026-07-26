@@ -1,0 +1,63 @@
+{
+    "star": {
+        "pin": "1234",
+        "name": "M. Ahmed Khan",
+        "accounts": [
+            {
+                "accountNumber": "6166359415",
+                "accountName": "Primary Savings",
+                "balance": 452800.5,
+                "transactions": [
+                    {
+                        "desc": "Online Shopping",
+                        "amount": -5500.0,
+                        "date": 1761577194.156529,
+                        "type": "withdrawal",
+                        "recipient": "Daraz PK"
+                    },
+                    {
+                        "desc": "Cafe Coffee Day",
+                        "amount": -750.0,
+                        "date": 1761490794.156526,
+                        "type": "payment",
+                        "recipient": "Cafe CD"
+                    },
+                    {
+                        "desc": "Sample Deposit",
+                        "amount": 15000.0,
+                        "date": 1761231594.1565225,
+                        "type": "deposit",
+                        "recipient": "Self"
+                    },
+                    {
+                        "desc": "Monthly Salary",
+                        "amount": 250000.0,
+                        "date": 1759071594.1565275,
+                        "type": "deposit",
+                        "recipient": "Employer"
+                    }
+                ]
+            }
+        ]
+    },
+    "Faizan Raza": {
+        "pin": "0000",
+        "name": "Faizan",
+        "accounts": [
+            {
+                "accountNumber": "6182929202",
+                "accountName": "Primary Savings",
+                "balance": 0.0,
+                "transactions": [
+                    {
+                        "desc": "Faizan's Account Opened",
+                        "amount": 0.0,
+                        "date": 1761829292.0289888,
+                        "type": "info",
+                        "recipient": ""
+                    }
+                ]
+            }
+        ]
+    }
+}
